@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
   <url>
     <loc>https://thusedcoffee.github.io/</loc>
   </url>
+
   <url>
     <loc>https://thusedcoffee.github.io/daegu.html</loc>
   </url>
@@ -54,4 +56,39 @@
   <url>
     <loc>https://thusedcoffee.github.io/hyeonpung.html</loc>
   </url>
+
+  <url>
+    <loc>https://thusedcoffee.github.io/daegu1.html</loc>
+  </url>
+  <url>
+    <loc>https://thusedcoffee.github.io/gyeongsan1.html</loc>
+  </url>
+  <url>
+    <loc>https://thusedcoffee.github.io/gumi1.html</loc>
+  </url>
+  <url>
+    <loc>https://thusedcoffee.github.io/gimcheon1.html</loc>
+  </url>
+  <url>
+    <loc>https://thusedcoffee.github.io/jinju1.html</loc>
+  </url>
+  <url>
+    <loc>https://thusedcoffee.github.io/geoje1.html</loc>
+  </url>
+  <url>
+    <loc>https://thusedcoffee.github.io/ulsan1.html</loc>
+  </url>
+  <url>
+    <loc>https://thusedcoffee.github.io/busan1.html</loc>
+  </url>
+  <url>
+    <loc>https://thusedcoffee.github.io/changwon1.html</loc>
+  </url>
+  <url>
+    <loc>https://thusedcoffee.github.io/gimhae1.html</loc>
+  </url>
+  <url>
+    <loc>https://thusedcoffee.github.io/yangsan1.html</loc>
+  </url>
+
 </urlset>
